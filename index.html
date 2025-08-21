@@ -1,0 +1,266 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sai Teja Thakkallapally – Portfolio</title>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #2c3e50, #3498db);
+      color: #fff;
+      scroll-behavior: smooth;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      animation: slideDown 1.2s ease;
+    }
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      box-shadow: 0 0 20px #00f7ff;
+      animation: glowPulse 2s infinite;
+      transition: transform 0.3s;
+    }
+    header img:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes glowPulse {
+      0% { box-shadow: 0 0 10px #00f7ff; }
+      50% { box-shadow: 0 0 25px #00f7ff, 0 0 50px #00f7ff; }
+      100% { box-shadow: 0 0 10px #00f7ff; }
+    }
+
+    .intro-links {
+      margin-top: 1rem;
+    }
+    .intro-links a {
+      color: #00f7ff;
+      font-size: 1.8rem;
+      margin: 0 12px;
+      transition: transform 0.3s, color 0.3s;
+      display: inline-block;
+    }
+    .intro-links a:hover {
+      transform: scale(1.3);
+      color: #fff;
+    }
+
+    nav {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      transition: all 0.3s ease-in-out;
+    }
+    nav a:hover {
+      color: #00f7ff;
+      background: rgba(255, 255, 255, 0.2);
+      box-shadow: 0 0 10px #00f7ff;
+    }
+
+    section {
+      padding: 3rem 2rem;
+      animation: fadeUp 1.2s ease;
+    }
+    @keyframes fadeUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .grid {
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1.5rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.4s, box-shadow 0.4s;
+      animation: fadeIn 1.5s ease;
+      position: relative;
+    }
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6), 0 0 20px #00f7ff;
+    }
+
+    h1, h2, h3, h4 {
+      margin-top: 0;
+      text-shadow: 0 0 5px #000, 0 0 10px #00f7ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(0,0,0,0.7);
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      animation: fadeIn 2s ease;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="profile.jpg" alt="Profile Picture">
+    <h1>Sai Teja Thakkallapally</h1>
+    <p>Computer Science Student</p>
+    <div class="intro-links">
+      <a href="mailto:saiteja7028@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      <a href="http://www.linkedin.com/in/saiteja-thakkalapally-6489ab37b" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://github.com/saiteja7781" target="_blank"><i class="fa-brands fa-github"></i></a>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>I am Sai Teja Thakkallapally, an aspiring Data Science Engineer with a strong foundation in 
+        Computer Science. Skilled in C/C++, HTML, CSS, JavaScript, and exploring data science concepts, 
+        I am passionate about analyzing data, building intelligent solutions, and solving challenging problems 
+        through technology.</p>
+      </div>
+    </section>
+
+    <!-- Updated Education Section -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>SR University</h3>
+          <p>Warangal</p>
+          <p><strong>Bachelor of Technology in Computer Science and Engineering</strong></p>
+          <p>Aug 2023 – May 2027</p>
+          
+          <!-- CGPA Badge -->
+          <div style="position:absolute; top:15px; right:15px; background:#00f7ff; color:#000; 
+                      padding:6px 15px; border-radius:10px; font-weight:bold;">
+            CGPA 6.9
+          </div>
+
+          <!-- Subjects -->
+          <div style="margin-top:2rem;">
+            <span style="background:rgba(255,255,255,0.2); padding:6px 12px; border-radius:20px; margin:5px; display:inline-block;">
+              Programming for Problem Solving (C Programming)
+            </span>
+            <span style="background:rgba(255,255,255,0.2); padding:6px 12px; border-radius:20px; margin:5px; display:inline-block;">
+              Operating Systems
+            </span>
+            <span style="background:rgba(255,255,255,0.2); padding:6px 12px; border-radius:20px; margin:5px; display:inline-block;">
+              Data Structures
+            </span>
+            <span style="background:rgba(255,255,255,0.2); padding:6px 12px; border-radius:20px; margin:5px; display:inline-block;">
+              Discrete Mathematics
+            </span>
+            <span style="background:rgba(255,255,255,0.2); padding:6px 12px; border-radius:20px; margin:5px; display:inline-block;">
+              Digital Logic Design
+            </span>
+            <span style="background:rgba(255,255,255,0.2); padding:6px 12px; border-radius:20px; margin:5px; display:inline-block;">
+              Object Oriented Programming using C++
+            </span>
+            <span style="background:rgba(255,255,255,0.2); padding:6px 12px; border-radius:20px; margin:5px; display:inline-block;">
+              Database Management Systems
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="card">C / C++</div>
+        <div class="card">HTML / CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Git / GitHub</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Billing System in C</h3>
+          <p>This project is a simple <strong>Billing System in C</strong> that generates customer bills by taking inputs like bill ID, date, customer details, and purchased items with rate and quantity. It automatically calculates the total amount and displays a neatly formatted bill, reducing manual errors and saving time.</p>
+          <ul>
+            <li>Developed a C-based billing system to handle customer purchase details.</li>
+            <li>Implemented functionalities for adding, deleting, and updating product details.</li>
+            <li>Designed to calculate total bills and generate receipts efficiently.</li>
+          </ul>
+          <p><strong>Technologies Used:</strong> C Programming, File Handling</p>
+        </div>
+        <div class="card">
+          <h3>Career Guidance Website for Rural Students</h3>
+          <p>Developed a comprehensive platform to help rural students access information about educational streams, career paths, and entrance examinations for higher education opportunities.</p>
+          <h4>Key Achievements:</h4>
+          <ul>
+            <li>Created user-friendly interface for rural students</li>
+            <li>Comprehensive database of educational streams after 10th, 12th, and graduation</li>
+            <li>Included entrance exam information for renowned institutions</li>
+            <li>Successfully hosted on GitHub Pages</li>
+          </ul>
+          <p><strong>Technologies Used:</strong> HTML, CSS, JavaScript, GitHub Pages</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p><i class="fa-solid fa-phone"></i> +91-9515277829</p>
+        <p><i class="fa-solid fa-envelope"></i> saiteja7028@gmail.com</p>
+        <p><i class="fa-brands fa-linkedin"></i> <a href="http://www.linkedin.com/in/saiteja-thakkalapally-6489ab37b" target="_blank">http://www.linkedin.com/in/saiteja-thakkalapally-6489ab37b</a></p>
+        <p><i class="fa-brands fa-github"></i> <a href="https://github.com/saiteja7781" target="_blank">https://github.com/saiteja7781</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Sai Teja Thakkallapally. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
